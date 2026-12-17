@@ -6,8 +6,3 @@ def happy():
 
 def A():
     print("Branch name is Feature")
-
-
-def B():
-    pass
-
