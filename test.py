@@ -2,5 +2,5 @@ def welcome():
     print("Welcome")
 
 def happy():
-    pass
+    print("Hello, This is feature A")
 
